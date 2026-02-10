@@ -1,0 +1,36 @@
+.feature-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Card style */
+.feature-card {
+  width: 160px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon */
+.icon {
+  font-size: 1.8rem;
+}
+
+/* Label */
+.label {
+  font-size: 0.9rem;
+  margin: 8px 0;
+  opacity: 0.9;
+}
+
+/* Value */
+.value {
+  font-size: 1.4rem;
+  font-weight: 700;
+}

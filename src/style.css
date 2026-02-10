@@ -1,0 +1,14 @@
+/* GLOBAL SKY + CLOUD BACKGROUND */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  background-image: url('https://images.unsplash.com/photo-1501630834273-4b5604d2ee31');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  font-family: 'Poppins', sans-serif;
+}
